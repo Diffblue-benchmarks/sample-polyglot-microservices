@@ -1,3 +1,2 @@
-flask==0.10.1
-Werkzeug==0.14.1
-berlioz>=0.1.22
+flask>=3.0
+requests>=2.31
